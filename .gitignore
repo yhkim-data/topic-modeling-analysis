@@ -1,0 +1,24 @@
+# 원시 데이터 / 고객 자료
+1. 자료/
+
+# 고객 보고서 / 납품물
+*.docx
+*.zip
+애도연구 결과_3차 분석_1205.xlsx
+분석결과_표_추가요청.xlsx
+분석결과_표_추가요청_최종.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+.claude/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
